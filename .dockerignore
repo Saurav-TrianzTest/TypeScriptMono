@@ -1,0 +1,51 @@
+# Exclude build artifacts
+target/
+build/
+*.class
+*.jar
+*.war
+
+# Exclude Maven wrapper files (CRITICAL - use system mvn only)
+mvnw
+mvnw.cmd
+.mvn/
+
+# Exclude Gradle wrapper files (CRITICAL - use system gradle only)
+gradlew
+gradlew.bat
+gradle/wrapper/
+
+# Exclude IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Exclude version control
+.git/
+.gitignore
+.gitattributes
+
+# Exclude documentation
+*.md
+docs/
+
+# Exclude logs
+logs/
+*.log
+
+# Exclude test files
+src/test/
+
+# Exclude OS files
+.DS_Store
+Thumbs.db
+
+# Exclude Docker files
+Dockerfile
+docker-compose.yml
+.dockerignore
